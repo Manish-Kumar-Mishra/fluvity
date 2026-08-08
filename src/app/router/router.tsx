@@ -1,4 +1,4 @@
-import { createBrowserRouter } from 'react-router-dom';
+import { createHashRouter } from 'react-router-dom';
 import { PublicLayout } from '@/layouts/PublicLayout';
 import { WorkspaceLayout } from '@/layouts/WorkspaceLayout';
 import { HomePage } from '@/features/projects/HomePage';
@@ -13,7 +13,7 @@ import { ProjectSettingsPage } from '@/features/projects/ProjectSettingsPage';
 
 import { ProjectsListPage } from '@/features/projects/ProjectsListPage';
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   {
     element: <PublicLayout />,
     children: [
@@ -28,6 +28,10 @@ export const router = createBrowserRouter([
       {
         path: '/import',
         element: <ImportPage />,
+      },
+      {
+        path: '*',
+        element: <div style={{ padding: '2rem', textAlign: 'center' }}>Page not found.</div>,
       },
     ],
   },
@@ -62,6 +66,10 @@ export const router = createBrowserRouter([
       {
         path: 'settings',
         element: <ProjectSettingsPage />,
+      },
+      {
+        path: '*',
+        element: <div style={{ padding: '2rem', textAlign: 'center' }}>Project page not found.</div>,
       },
     ],
   },

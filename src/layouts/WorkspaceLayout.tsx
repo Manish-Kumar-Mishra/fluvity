@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink, Outlet, useParams, useLocation, useNavigate } from 'react-router-dom';
 import {
-  Layers,
   LayoutDashboard,
   ListFilter,
   Database,
