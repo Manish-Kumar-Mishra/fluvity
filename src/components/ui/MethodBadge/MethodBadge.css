@@ -1,0 +1,98 @@
+/* ========================================================
+   MethodBadge
+   ======================================================== */
+
+.methodBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 11px;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.methodCount {
+  margin-left: 4px;
+  font-weight: 700;
+  opacity: 0.95;
+}
+
+.methodSm {
+  height: 20px;
+  padding: 0 6px;
+  font-size: 10px;
+}
+
+.methodLg {
+  height: 26px;
+  padding: 0 10px;
+  font-size: 12px;
+}
+
+.methodGet {
+  color: var(--method-get);
+  background-color: #ECFDF5;
+  border-color: #A7F3D0;
+}
+
+.methodPost {
+  color: var(--method-post);
+  background-color: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.methodPut {
+  color: var(--method-put);
+  background-color: #FFFBEB;
+  border-color: #FDE68A;
+}
+
+.methodPatch {
+  color: var(--method-patch);
+  background-color: #F5F3FF;
+  border-color: #DDD6FE;
+}
+
+.methodDelete {
+  color: var(--method-delete);
+  background-color: #FEF2F2;
+  border-color: #FECACA;
+}
+
+.methodOther {
+  color: var(--text-secondary);
+  background-color: var(--surface-subtle);
+  border-color: var(--border);
+}
+
+/* Dark mode overrides for method badge backgrounds */
+[data-theme="dark"] .methodGet {
+  background-color: rgba(16, 185, 129, 0.1);
+  border-color: rgba(16, 185, 129, 0.25);
+}
+[data-theme="dark"] .methodPost {
+  background-color: rgba(59, 130, 246, 0.1);
+  border-color: rgba(59, 130, 246, 0.25);
+}
+[data-theme="dark"] .methodPut {
+  background-color: rgba(245, 158, 11, 0.1);
+  border-color: rgba(245, 158, 11, 0.25);
+}
+[data-theme="dark"] .methodPatch {
+  background-color: rgba(139, 92, 246, 0.1);
+  border-color: rgba(139, 92, 246, 0.25);
+}
+[data-theme="dark"] .methodDelete {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-color: rgba(239, 68, 68, 0.25);
+}

@@ -1,0 +1,64 @@
+/* ========================================================
+   IconButton
+   ======================================================== */
+
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
+}
+
+.iconButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ---- Sizes ---- */
+.iconSizeSm {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+}
+
+.iconSizeMd {
+  width: 36px;
+  height: 36px;
+}
+
+.iconSizeLg {
+  width: 40px;
+  height: 40px;
+}
+
+/* ---- Variants ---- */
+.iconGhost {
+  background-color: transparent;
+}
+
+.iconGhost:hover:not(:disabled) {
+  background-color: var(--surface-subtle);
+  color: var(--text-primary);
+}
+
+.iconSecondary {
+  background-color: var(--surface);
+  border-color: var(--border);
+}
+
+.iconSecondary:hover:not(:disabled) {
+  background-color: var(--surface-subtle);
+  border-color: var(--border-strong);
+}

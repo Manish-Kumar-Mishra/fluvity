@@ -1,0 +1,105 @@
+/* ========================================================
+   Floating Canvas Inspector Overlay Card
+   ======================================================== */
+
+.inspectorCard {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 340px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  z-index: 10;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.inspectorCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background-color: var(--surface-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.inspectorCardLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.inspectorCloseBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  cursor: pointer;
+  border: none;
+  background: none;
+  transition: color 0.12s ease, background-color 0.12s ease;
+}
+
+.inspectorCloseBtn:hover {
+  background-color: var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.inspectorCardBody {
+  padding: 16px;
+}
+
+.inspectorTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.inspectorTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.inspectorDesc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.inspectorSection {
+  margin-top: 16px;
+}
+
+.inspectorSectionLabel {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.inspectorKvGrid {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.kvKey {
+  color: var(--text-secondary);
+}
+
+.kvValue {
+  color: var(--text-primary);
+  font-weight: 600;
+}

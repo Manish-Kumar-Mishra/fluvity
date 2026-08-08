@@ -1,0 +1,373 @@
+/* Container & Header */
+.overviewContainer {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.overviewHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.overviewHeaderContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.overviewEyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.overviewTitle {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.overviewDescription {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin-bottom: 10px;
+}
+
+.overviewMetaRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.overviewMetaDot {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Metrics Row */
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.metricCard {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  min-height: 92px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.15s ease;
+}
+
+.metricCard:hover {
+  border-color: var(--border-strong);
+}
+
+.metricHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.metricIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+
+.metricIconAuthenticated {
+  color: var(--accent);
+}
+
+.metricIconDeprecated {
+  color: var(--warning);
+}
+
+.metricValue {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+}
+
+.metricValueAuthenticated {
+  color: var(--accent);
+}
+
+.metricValueDeprecated {
+  color: var(--warning);
+}
+
+/* Main Content Grid */
+.overviewMainGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 24px;
+  margin-top: 24px;
+  align-items: start;
+}
+
+.overviewLeftColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.overviewRightColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Base Panel */
+.panelCard {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.panelTitleGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.panelTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.panelSubtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+.panelLinkAction {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.panelLinkAction:hover {
+  color: var(--accent-hover);
+}
+
+/* API Structure Table */
+.structureTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.structureTable th {
+  padding: 12px 24px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--surface-subtle);
+}
+
+.structureRow {
+  height: 56px;
+  transition: background-color 0.15s ease;
+}
+
+.structureRow:hover {
+  background-color: var(--surface-subtle);
+}
+
+.structureRow td {
+  padding: 12px 24px;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.structureRow:last-child td {
+  border-bottom: none;
+}
+
+.domainCell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.domainIcon {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+}
+
+.countCell {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.methodsCell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* API Information List */
+.infoList {
+  padding: 8px 20px;
+}
+
+.infoRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 13px;
+}
+
+.infoRow:last-child {
+  border-bottom: none;
+}
+
+.infoKey {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.infoValue {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.infoValueMono {
+  font-family: var(--font-mono);
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Quick Actions List */
+.quickActionsList {
+  padding: 8px 12px;
+}
+
+.quickActionRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 44px;
+  padding: 0 12px;
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.quickActionRow:hover {
+  background-color: var(--surface-subtle);
+  color: var(--accent);
+}
+
+.quickActionLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.quickActionIcon {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  transition: color 0.15s ease;
+}
+
+.quickActionRow:hover .quickActionIcon {
+  color: var(--accent);
+}
+
+.quickActionArrow {
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.quickActionRow:hover .quickActionArrow {
+  color: var(--accent);
+  transform: translateX(2px);
+}
+
+/* Responsive queries */
+@media (max-width: 1200px) {
+  .metricsGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .overviewMainGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .metricsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .panelHeader {
+    padding: 16px 20px;
+  }
+  .structureTable th,
+  .structureRow td {
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .metricsGrid {
+    grid-template-columns: 1fr;
+  }
+}

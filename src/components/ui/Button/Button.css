@@ -1,0 +1,126 @@
+/* ========================================================
+   Button
+   ======================================================== */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 16px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.button:disabled,
+.button.isDisabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.buttonLabel {
+  line-height: 1;
+}
+
+.buttonIcon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* ---- Sizes ---- */
+.sizeSm {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 13px;
+  border-radius: var(--radius-sm);
+}
+
+.sizeMd {
+  height: 40px;
+  padding: 0 16px;
+  font-size: 14px;
+}
+
+.sizeLg {
+  height: 44px;
+  padding: 0 20px;
+  font-size: 15px;
+}
+
+/* ---- Variants ---- */
+.variantPrimary {
+  background-color: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.variantPrimary:hover:not(:disabled):not(.isDisabled) {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.variantSecondary {
+  background-color: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+.variantSecondary:hover:not(:disabled):not(.isDisabled) {
+  background-color: var(--surface-subtle);
+  border-color: var(--border-strong);
+}
+
+.variantGhost {
+  background-color: transparent;
+  color: var(--text-secondary);
+}
+
+.variantGhost:hover:not(:disabled):not(.isDisabled) {
+  background-color: var(--surface-subtle);
+  color: var(--text-primary);
+}
+
+.variantDanger {
+  background-color: #FEF2F2;
+  color: var(--error);
+  border-color: #FECACA;
+}
+
+.variantDanger:hover:not(:disabled):not(.isDisabled) {
+  background-color: var(--error);
+  color: #ffffff;
+  border-color: var(--error);
+}
+
+/* ---- Spinner ---- */
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 600ms linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,73 @@
+/* ========================================================
+   Fluvity — Design Tokens
+   ======================================================== */
+
+/* Light is the default. Dark activates via data-theme. */
+:root,
+[data-theme="light"] {
+  --background: #F8FAFC;
+  --surface: #FFFFFF;
+  --surface-subtle: #F8FAFC;
+  --surface-elevated: #FFFFFF;
+
+  --border: #E5E7EB;
+  --border-subtle: #EEF1F5;
+  --border-strong: #D5DAE1;
+
+  --text-primary: #111827;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+
+  --accent: #2563EB;
+  --accent-hover: #1D4ED8;
+  --accent-soft: #EFF6FF;
+  --accent-border: #BFDBFE;
+
+  --success: #059669;
+  --warning: #D97706;
+  --error: #DC2626;
+  --focus: #2563EB;
+
+  /* HTTP Method Tokens */
+  --method-get: #059669;
+  --method-post: #2563EB;
+  --method-put: #D97706;
+  --method-patch: #7C3AED;
+  --method-delete: #DC2626;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --background: #0B0E14;
+  --surface: #13161F;
+  --surface-subtle: #0F1219;
+  --surface-elevated: #1A1E2B;
+
+  --border: #252A36;
+  --border-subtle: #1C2030;
+  --border-strong: #3B4252;
+
+  --text-primary: #E8ECF4;
+  --text-secondary: #8B95A9;
+  --text-muted: #5C6678;
+
+  --accent: #3B82F6;
+  --accent-hover: #60A5FA;
+  --accent-soft: rgba(59, 130, 246, 0.1);
+  --accent-border: rgba(59, 130, 246, 0.25);
+
+  --success: #10B981;
+  --warning: #F59E0B;
+  --error: #EF4444;
+  --focus: #3B82F6;
+
+  /* HTTP Method Tokens */
+  --method-get: #10B981;
+  --method-post: #3B82F6;
+  --method-put: #F59E0B;
+  --method-patch: #8B5CF6;
+  --method-delete: #EF4444;
+
+  color-scheme: dark;
+}

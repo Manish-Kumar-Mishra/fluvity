@@ -1,0 +1,81 @@
+/* ========================================================
+   Badge
+   ======================================================== */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 22px;
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.badgeSm {
+  height: 20px;
+  padding: 0 6px;
+  font-size: 11px;
+}
+
+.badgeDefault {
+  background-color: var(--surface-subtle);
+  color: var(--text-secondary);
+  border-color: var(--border);
+}
+
+.badgeOutline {
+  background-color: transparent;
+  color: var(--text-secondary);
+  border-color: var(--border-strong);
+}
+
+.badgeSuccess {
+  background-color: #ECFDF5;
+  color: var(--success);
+  border-color: #A7F3D0;
+}
+
+.badgeWarning {
+  background-color: #FFFBEB;
+  color: var(--warning);
+  border-color: #FDE68A;
+}
+
+.badgeError {
+  background-color: #FEF2F2;
+  color: var(--error);
+  border-color: #FECACA;
+}
+
+.badgeAccent {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent-border);
+}
+
+[data-theme="dark"] .badgeSuccess {
+  background-color: rgba(16, 185, 129, 0.1);
+  border-color: rgba(16, 185, 129, 0.25);
+}
+
+[data-theme="dark"] .badgeWarning {
+  background-color: rgba(245, 158, 11, 0.1);
+  border-color: rgba(245, 158, 11, 0.25);
+}
+
+[data-theme="dark"] .badgeError {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-color: rgba(239, 68, 68, 0.25);
+}
+
+[data-theme="dark"] .badgeDanger {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-color: rgba(239, 68, 68, 0.25);
+}

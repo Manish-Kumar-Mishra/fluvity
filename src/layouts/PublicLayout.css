@@ -1,0 +1,75 @@
+
+.publicLayout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background-color: var(--background);
+}
+
+/* ---- Header ---- */
+.publicHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  padding: 0 28px;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.publicBrand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-primary);
+}
+
+.brandLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+}
+
+.brandLogoImg {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+}
+
+.brandTitle {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* ---- Content ---- */
+.publicContent {
+  flex: 1;
+  width: 100%;
+}
+
+/* ---- Footer ---- */
+.publicFooter {
+  padding: 16px 32px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 768px) {
+  .publicHeader {
+    padding: 0 16px;
+  }
+  .publicContent {
+    padding: 0 16px;
+  }
+  .publicFooter {
+    padding: 16px;
+  }
+}

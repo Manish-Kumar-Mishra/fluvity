@@ -1,0 +1,46 @@
+/* ========================================================
+   Bottom-Left Graph Legend Overlay
+   ======================================================== */
+
+.graphLegend {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 12px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  font-size: 11px;
+  color: var(--text-secondary);
+  z-index: 5;
+  user-select: none;
+}
+
+.legendGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 500;
+}
+
+.legendDivider {
+  width: 1px;
+  height: 12px;
+  background-color: var(--border);
+}
+
+.legendEdge {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+}

@@ -1,0 +1,646 @@
+/* ========================================================
+   Flow Builder Workspace Layout & Component Styles
+   ======================================================== */
+
+.builderContainer {
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - 64px - 64px);
+  min-height: 560px;
+  background-color: var(--workspace-bg);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Builder Header */
+.builderHeader {
+  height: 56px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+  gap: 16px;
+}
+
+.builderHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.builderBackLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.builderBackLink:hover {
+  background-color: var(--surface-subtle);
+  color: var(--text-primary);
+}
+
+.builderTitleDivider {
+  color: var(--border-strong);
+  font-size: 14px;
+}
+
+.builderFlowTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.builderHeaderCenter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.builderHeaderRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Builder Main 3-Column Body */
+.builderBody {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Left Palette */
+.endpointPalette {
+  width: 300px;
+  flex-shrink: 0;
+  background-color: var(--surface);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.paletteHeader {
+  padding: 12px 16px 8px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.paletteTitle {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.paletteSearch {
+  padding: 0 16px 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.paletteFilterRow {
+  display: flex;
+  gap: 8px;
+}
+
+.paletteSelect {
+  height: 32px;
+  flex: 1;
+  padding: 0 24px 0 8px;
+  background-color: var(--surface-subtle);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24' fill='none' stroke='%3C%2394A3B8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+}
+
+.paletteContent {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 12px 16px 12px;
+}
+
+.paletteDomainGroup {
+  margin-bottom: 16px;
+}
+
+.paletteDomainHeader {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 6px 4px;
+}
+
+.paletteItemCard {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background-color: var(--surface);
+  cursor: grab;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
+  user-select: none;
+  margin-bottom: 4px;
+}
+
+.paletteItemCard:hover {
+  background-color: var(--surface-subtle);
+  border-color: var(--border);
+}
+
+.paletteItemCard:active {
+  cursor: grabbing;
+}
+
+.paletteItemPath {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Center Flow Canvas */
+.flowCanvasContainer {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background-color: #f8fafc;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+[data-theme="dark"] .flowCanvasContainer {
+  background-color: #0b0e14;
+}
+
+/* Canvas Toolbar Overlay */
+.canvasToolbar {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  z-index: 5;
+}
+
+/* Custom Flow Step Node */
+.flowStepNodeCard {
+  width: 250px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.flowStepNodeCard:hover {
+  border-color: var(--border-strong);
+}
+
+.flowStepNodeCardSelected {
+  border-color: var(--accent) !important;
+  background-color: var(--accent-soft) !important;
+  box-shadow: 0 0 0 2px var(--accent-border) !important;
+}
+
+.stepNodeHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  background-color: var(--surface-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.stepNumberBadge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  background-color: var(--accent-soft);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+}
+
+.stepNodeBody {
+  padding: 10px;
+}
+
+.stepNodePathRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.stepNodePathText {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stepNodeSummary {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.stepNodeNoteSnippet {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-style: italic;
+  background-color: var(--surface-subtle);
+  padding: 4px 6px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Empty Flow State Canvas Overlay */
+.emptyFlowOverlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 32px;
+  background-color: var(--surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  max-width: 360px;
+  pointer-events: auto;
+  z-index: 10;
+}
+
+/* Right Context Inspector */
+.flowInspectorPanel {
+  width: 320px;
+  flex-shrink: 0;
+  background-color: var(--surface);
+  border-left: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.inspectorHeaderTitle {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.inspectorMainTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.inspectorMainDesc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.inspectorSectionBlock {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.inspectorSectionTitle {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.noteTextarea {
+  width: 100%;
+  height: 80px;
+  padding: 8px 10px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  color: var(--text-primary);
+  outline: none;
+  resize: vertical;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease;
+}
+
+.noteTextarea:focus {
+  border-color: var(--accent);
+}
+
+/* ========================================================
+   Interactive Drag & Drop, Drop Indicator, Preview Ghost
+   ======================================================== */
+
+.flowCanvasDraggingOver {
+  outline: 2px dashed var(--accent) !important;
+  outline-offset: -4px;
+  background-color: var(--accent-subtle, rgba(59, 130, 246, 0.04)) !important;
+}
+
+.canvasDropIndicator {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: var(--radius-full, 9999px);
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+  pointer-events: none;
+  animation: dropPulse 1.5s infinite ease-in-out;
+}
+
+@keyframes dropPulse {
+  0%, 100% { transform: translateX(-50%) scale(1); }
+  50% { transform: translateX(-50%) scale(1.04); }
+}
+
+.dragPreviewGhost {
+  position: absolute;
+  top: -1000px;
+  left: -1000px;
+  padding: 6px 12px;
+  background-color: var(--surface-elevated, #1e293b);
+  color: #ffffff;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+}
+
+/* ========================================================
+   Right-Click Context Menu
+   ======================================================== */
+
+.canvasContextMenu {
+  min-width: 180px;
+  background-color: var(--surface-elevated, var(--surface));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md, 8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.contextMenuItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 10px;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm, 4px);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.contextMenuItem:hover {
+  background-color: var(--surface-subtle);
+  color: var(--accent);
+}
+
+.contextMenuItemDanger:hover {
+  background-color: var(--error-soft, rgba(239, 68, 68, 0.1));
+  color: var(--error, #ef4444);
+}
+
+.contextMenuDivider {
+  height: 1px;
+  background-color: var(--border-subtle);
+  margin: 4px 0;
+}
+
+/* ========================================================
+   Node Header Quick Actions & Inline Title Edit
+   ======================================================== */
+
+.nodeHeaderActions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  opacity: 0.6;
+  transition: opacity 0.15s ease;
+}
+
+.flowStepNodeCard:hover .nodeHeaderActions {
+  opacity: 1;
+}
+
+.nodeActionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-sm, 4px);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background-color 0.12s ease, color 0.12s ease;
+}
+
+.nodeActionBtn:hover {
+  background-color: var(--surface-subtle);
+  color: var(--text-primary);
+}
+
+.nodeActionBtnDanger:hover {
+  background-color: var(--error-soft, rgba(239, 68, 68, 0.1));
+  color: var(--error, #ef4444);
+}
+
+.stepNodeTitleText {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+  word-break: break-word;
+  margin-bottom: 2px;
+}
+
+.stepNodeTitleText:hover {
+  color: var(--accent);
+}
+
+.stepNodeTitleEditRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.stepNodeTitleInput {
+  flex: 1;
+  height: 24px;
+  padding: 0 6px;
+  background-color: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.nodeTitleSaveBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background-color: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Handles styling */
+.handleStyle {
+  width: 8px !important;
+  height: 8px !important;
+  background-color: var(--accent) !important;
+  border: 2px solid var(--surface) !important;
+}
+
+/* ========================================================
+   Empty State Enhanced Visuals
+   ======================================================== */
+
+.emptyFlowIconRing {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: var(--accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.emptyFlowGuideGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.emptyFlowGuideCard {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md, 6px);
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-align: left;
+}
+
+/* Modal Endpoint Row Selection Styles */
+.endpointModalRow:hover {
+  background-color: var(--surface-subtle) !important;
+  border-color: var(--border-strong) !important;
+  transform: translateY(-1px);
+}
+
+.endpointModalRowSelected {
+  border-color: var(--accent, #3b82f6) !important;
+  background-color: var(--accent-soft, rgba(59, 130, 246, 0.08)) !important;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.15);
+}
+
+

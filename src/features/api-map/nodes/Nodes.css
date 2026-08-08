@@ -1,0 +1,146 @@
+/* ========================================================
+   Custom Node Styles for React Flow Canvas
+   ======================================================== */
+
+.mapNode {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+  font-family: var(--font-sans);
+  overflow: hidden;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  cursor: pointer;
+}
+
+.mapNode:hover {
+  border-color: var(--border-strong);
+}
+
+.domainNodeCard {
+  width: 240px;
+}
+
+.endpointNodeCard {
+  width: 280px;
+}
+
+.schemaNodeCard {
+  width: 240px;
+}
+
+.nodeSelected {
+  border-color: var(--accent) !important;
+  background-color: var(--accent-soft) !important;
+  box-shadow: 0 0 0 2px var(--accent-border) !important;
+}
+
+.nodeHighlight {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25) !important;
+}
+
+.nodeHeader {
+  padding: 10px 12px 6px 12px;
+}
+
+.nodeHeaderTitle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nodeTitleText {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.endpointHeaderRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.nodePathText {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nodeBody {
+  padding: 0 12px 10px 12px;
+}
+
+.nodeSubtitle {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.nodeSummaryText {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nodeMethodRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.nodeMetaRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.nodeTagText {
+  color: var(--text-muted);
+}
+
+.nodeFooterBtn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 6px 12px;
+  background-color: var(--surface-subtle);
+  border: none;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+  transition: background-color 0.12s ease;
+}
+
+.nodeFooterBtn:hover {
+  background-color: var(--accent-soft);
+}
+
+.handleStyle {
+  width: 8px !important;
+  height: 8px !important;
+  background-color: var(--border-strong) !important;
+  border: 2px solid var(--surface) !important;
+}
+
+.handleStyle:hover {
+  background-color: var(--accent) !important;
+}
