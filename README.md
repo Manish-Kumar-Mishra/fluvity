@@ -54,19 +54,19 @@ Import an OpenAPI 3.x JSON or YAML document, explore endpoints and schemas, visu
 
 ### Landing Page
 
-![Fluvity Landing Page](docs/screenshots/landing-page.png)
+![Fluvity Landing Page](/public/images/preview/flow-builder.png)
 
 ### Project Overview
 
-![Project Overview](docs/screenshots/project-overview.png)
+![Project Overview](/public/images/preview/overview.png)
 
 ### API Map
 
-![API Map](docs/screenshots/api-map.png)
+![API Map](/public/images/preview/map.png)
 
 ### Flow Builder
 
-![Flow Builder](docs/screenshots/flow-builder.png)
+![Flow Builder](/public/images/preview/flow-builder.png)
 
 ---
 
