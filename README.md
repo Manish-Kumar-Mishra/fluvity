@@ -8,45 +8,50 @@ Import an OpenAPI 3.x JSON or YAML document, explore endpoints and schemas, visu
 
 > **Local-first:** Fluvity does not require a backend, database, authentication service, or server-side file upload.
 
+### 🔗 Links
+
+- 🚀 **[Live Demo](https://manish-kumar-mishra.github.io/fluvity/)**
+- 💻 **[GitHub Repository](https://github.com/Manish-Kumar-Mishra/fluvity)**
+
 ---
 
 ## ✨ Features
 
 ### OpenAPI Explorer
 
-* Import OpenAPI 3.0 / 3.1 JSON and YAML files
-* Validate OpenAPI specifications
-* Clear validation feedback for invalid documents
-* Browse and search endpoints
-* Filter endpoints by HTTP method and domain
-* Inspect parameters, request bodies, responses, and security
-* Explore schemas and their properties
-* Identify required and optional fields
-* Inspect schema references and usage
+- Import OpenAPI 3.0 / 3.1 JSON and YAML files
+- Validate OpenAPI specifications
+- Clear validation feedback for invalid documents
+- Browse and search endpoints
+- Filter endpoints by HTTP method and domain
+- Inspect parameters, request bodies, responses, and security
+- Explore schemas and their properties
+- Identify required and optional fields
+- Inspect schema references and usage
 
 ### API Visualization
 
-* Interactive API relationship map
-* Visualize endpoints and schemas
-* Auto-layout and fit-to-view
-* Navigate complex API structures visually
+- Interactive API relationship map
+- Visualize endpoints and schemas
+- Auto-layout and fit-to-view
+- Navigate complex API structures visually
 
 ### API Flow Builder
 
-* Create developer-defined API flows
-* Add, reorder, duplicate, and remove flow steps
-* Add context and notes to individual steps
-* Organize important API journeys visually
+- Create developer-defined API flows
+- Add, reorder, duplicate, and remove flow steps
+- Add context and notes to individual steps
+- Organize important API journeys visually
 
 ### Project Management
 
-* Create projects from OpenAPI specifications
-* Rename projects
-* Duplicate projects
-* Search and sort projects
-* Export projects
-* Delete projects
-* Persist project data locally in the browser
+- Create projects from OpenAPI specifications
+- Rename projects
+- Duplicate projects
+- Search and sort projects
+- Export projects
+- Delete projects
+- Persist project data locally in the browser
 
 ---
 
@@ -177,8 +182,8 @@ fluvity/
 
 ### Requirements
 
-* Node.js 20+
-* npm 10+
+- Node.js 20+
+- npm 10+
 
 ### Installation
 
@@ -244,11 +249,11 @@ Large OpenAPI specifications can become difficult to understand when viewed only
 
 Fluvity focuses on making API contracts easier to **explore, understand, and communicate** by combining:
 
-* Structured endpoint exploration
-* Schema inspection
-* Relationship visualization
-* API flow modeling
-* Local project organization
+- Structured endpoint exploration
+- Schema inspection
+- Relationship visualization
+- API flow modeling
+- Local project organization
 
 The goal is to provide a more visual way of understanding an API before writing or integrating application code.
 
@@ -260,11 +265,11 @@ OpenAPI specifications are processed directly in the browser.
 
 Fluvity currently does not require:
 
-* User accounts
-* Backend authentication
-* Database servers
-* Server-side file uploads
-* AI services
+- User accounts
+- Backend authentication
+- Database servers
+- Server-side file uploads
+- AI services
 
 Project information is stored locally in the user's browser.
 
@@ -274,12 +279,12 @@ Project information is stored locally in the user's browser.
 
 Fluvity currently focuses on:
 
-* OpenAPI exploration
-* API contract inspection
-* Schema understanding
-* API relationship visualization
-* Developer-defined API flows
-* Local-first project management
+- OpenAPI exploration
+- API contract inspection
+- Schema understanding
+- API relationship visualization
+- Developer-defined API flows
+- Local-first project management
 
 Fluvity **does not currently execute API requests**. It is focused on understanding and modeling API specifications rather than acting as an API client.
 
