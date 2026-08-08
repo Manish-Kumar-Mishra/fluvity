@@ -2,22 +2,32 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png+xml" href="/favicon.png" />
+    <link rel="icon" type="image/png+xml" href="./favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-       <meta
+    <meta
       name="description"
       content="Visual OpenAPI Explorer and API Flow Builder built with React and TypeScript."
     />
-<meta
+    <meta
       name="keywords"
       content="OpenAPI, Swagger, React, TypeScript, API Explorer, API Map"
     />
     <meta name="author" content="Manish Kumar Mishra" />
-     <title>Fluvity | Visual OpenAPI Explorer</title>
-    <script type="module" crossorigin src="/fluvity/assets/index-C-DhwxIx.js"></script>
+    <title>Fluvity | Visual OpenAPI Explorer</title>
+    <script type="text/javascript">
+      (function() {
+        const params = new URLSearchParams(window.location.search);
+        const redirect = params.get('redirect');
+        if (redirect && redirect.startsWith('/')) {
+          const nextUrl = `${window.location.origin}${redirect}${window.location.hash}`;
+          window.history.replaceState(null, '', nextUrl);
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/fluvity/assets/index-uZfVooJO.js"></script>
     <link rel="stylesheet" crossorigin href="/fluvity/assets/index-DQRCYtsT.css">
   </head>
   <body>
     <div id="root"></div>
   </body>
-</html> 
+</html>
